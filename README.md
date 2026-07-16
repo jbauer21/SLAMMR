@@ -35,19 +35,20 @@ The reference scene is [`Assets/Scenes/Main.unity`](Assets/Scenes/Main.unity), w
 
 Plus standard Unity built-in modules and IDE support packages (`com.unity.ide.rider`, `com.unity.ide.visualstudio`, `com.unity.collab-proxy`).
 
-### Third-party (Asset Store)
+### Third-party (Asset Store — not in this repo)
 
-| Asset | Location | Notes |
-|-------|----------|--------|
-| **OpenCV for Unity** (Enox Software) | [`Assets/OpenCVForUnity/`](Assets/OpenCVForUnity/) | Commercial package required for ArUco/ORB detection and PnP pose. Included in this repo so clones build without a separate Asset Store install; respect Enox Software’s license terms. |
+| Asset | Install location | Notes |
+|-------|------------------|--------|
+| **OpenCV for Unity** (Enox Software) | `Assets/OpenCVForUnity/` | Licensed commercial package required for ArUco/ORB detection and PnP pose. **Not included** in this repository. Import it from the [Unity Asset Store](https://assetstore.unity.com/) into the project after cloning. |
 
 ## Getting started
 
-1. Clone this repository (Git LFS is required for OpenCV native plugins: `git lfs install` before clone, or run it after if plugins are missing).
-2. Open the project in **Unity 6000.3.13f1**.
-3. Open `Assets/Scenes/Main.unity`.
-4. Print the **SLAMMRUCO** marker at **0.1 m × 0.1 m** (DICT_4X4_50) to match the sample pairing.
-5. Build and run on a Quest headset with passthrough camera access enabled (see [Docs/ImageTracking.md](Docs/ImageTracking.md)).
+1. Clone this repository.
+2. Import **OpenCV for Unity** from the Unity Asset Store so it lands at `Assets/OpenCVForUnity/` (and example StreamingAssets if prompted).
+3. Open the project in **Unity 6000.3.13f1**.
+4. Open `Assets/Scenes/Main.unity`.
+5. Print the **SLAMMRUCO** marker at **0.1 m × 0.1 m** (DICT_4X4_50) to match the sample pairing.
+6. Build and run on a Quest headset with passthrough camera access enabled (see [Docs/ImageTracking.md](Docs/ImageTracking.md)).
 
 ## Project layout
 

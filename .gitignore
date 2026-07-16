@@ -116,3 +116,10 @@ Desktop.ini
 # Editor / IDE
 .vscode/
 .idea/
+
+# Commercial Asset Store package — keep local; do not commit
+# OpenCV for Unity (Enox Software): import from the Asset Store after clone
+/[Aa]ssets/OpenCVForUnity/
+/[Aa]ssets/OpenCVForUnity.meta
+/[Aa]ssets/StreamingAssets/OpenCVForUnityExamples/
+/[Aa]ssets/StreamingAssets/OpenCVForUnityExamples.meta
