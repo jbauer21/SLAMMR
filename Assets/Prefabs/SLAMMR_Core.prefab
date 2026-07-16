@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8598034641249527607
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3116712794041562723}
+  - component: {fileID: 1018776869768115462}
+  - component: {fileID: 9100174366222062043}
+  - component: {fileID: 1810286884551703028}
+  - component: {fileID: 3108831655678067613}
+  m_Layer: 0
+  m_Name: SLAMMR_Core
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3116712794041562723
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8598034641249527607}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1018776869768115462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8598034641249527607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7f1a400eb02dd243bead9115f5cc79c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SLAMMR_ReferenceManager
+  referenceLibrary: {fileID: 0}
+--- !u!114 &9100174366222062043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8598034641249527607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93b32a09e0f38e74bbd0c381a0931c98, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SLAMMR_PassthroughStream
+  cameraAccess: {fileID: 0}
+  processingFPS: 15
+  flipFrameVertical: 1
+  hasNewData: 0
+--- !u!114 &1810286884551703028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8598034641249527607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b2b7c4016c04cb40b89a77ec121fab4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SLAMMR_VisionCore
+  visionStream: {fileID: 0}
+  extractOrbFeatures: 0
+  orbFeatureCount: 1500
+--- !u!114 &3108831655678067613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8598034641249527607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd33879fa8198c3459760a2664d8b605, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SLAMMR_ImageTracker
+  core: {fileID: 0}
+  referenceManager: {fileID: 0}
+  useArUcoTracking: 1
+  arucoDictionary: 0
+  expectedMarkerId: -1
+  matchThreshold: 64
+  minimumGoodMatches: 15
+  maxReprojectionError: 5
+  minInliers: 6
+  maxPositionJumpMeters: 0.4
+  rejectsBeforeRelock: 10
+  positionSmoothing: 8
+  rotationSmoothing: 8
+  OnAnyTargetFound:
+    m_PersistentCalls:
+      m_Calls: []
+  OnAnyTargetLost:
+    m_PersistentCalls:
+      m_Calls: []
+  showDebugVisual: 1
+  spawnBootTestMarker: 0

@@ -1,0 +1,43 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Unity YAML assets — treat as text for diffs/merges
+*.meta text eol=lf
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text eol=lf
+*.mat text eol=lf
+*.anim text eol=lf
+*.controller text eol=lf
+*.overrideController text eol=lf
+*.physicMaterial text eol=lf
+*.physicsMaterial2D text eol=lf
+*.playable text eol=lf
+*.mask text eol=lf
+*.brush text eol=lf
+*.flare text eol=lf
+*.fontsettings text eol=lf
+*.guiskin text eol=lf
+*.giparams text eol=lf
+*.renderTexture text eol=lf
+*.spriteatlas text eol=lf
+*.terrainlayer text eol=lf
+*.mixer text eol=lf
+*.shadervariants text eol=lf
+*.shader text eol=lf
+*.cginc text eol=lf
+*.hlsl text eol=lf
+*.compute text eol=lf
+
+# Scripts
+*.cs text eol=lf
+*.js text eol=lf
+*.shadergraph text eol=lf
+*.shadersubgraph text eol=lf
+
+# Git LFS — OpenCV for Unity native plugins (large binaries)
+Assets/OpenCVForUnity/Plugins/**/*.dll filter=lfs diff=lfs merge=lfs -text
+Assets/OpenCVForUnity/Plugins/**/*.so filter=lfs diff=lfs merge=lfs -text
+Assets/OpenCVForUnity/Plugins/**/*.a filter=lfs diff=lfs merge=lfs -text
+Assets/OpenCVForUnity/Plugins/**/*.aar filter=lfs diff=lfs merge=lfs -text
+Assets/OpenCVForUnity/Plugins/**/*.bundle filter=lfs diff=lfs merge=lfs -text
